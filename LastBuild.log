@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2025.12.18.0" projectFile="C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\boose.shfbproj" started="1/11/2026 10:03:50 PM">
+<buildStep step="Initializing">
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
+Locating components in the following folder(s):
+    C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components
+Using framework reflection data for &#39;.NET Framework 4.7.2&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Default2022&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022&#39;
+Loading and initializing plug-ins...
+Website Table of Contents Generator Version 2025.12.18.0
+Copyright &#169; 2006-2025, Eric Woodruff, All Rights Reserved
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Booseapp\booseapp\bin\Debug\net8.0-windows\BOOSE.dll
+    Found assembly &#39;C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Booseapp\booseapp\bin\Debug\net8.0-windows\BOOSE.dll&#39;
+Source: C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Booseapp\booseapp\bin\Debug\net8.0-windows\BOOSE.xml
+
+Copying XML comments files
+    C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Booseapp\booseapp\bin\Debug\net8.0-windows\BOOSE.xml -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\BOOSE.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0110
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-c39b93a5-5202-440e-8ecc-0b34b62e25f1.proj]
+Build started 1/11/2026 10:03:50 PM.
+
+Project &quot;C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\GenerateRefInfo-c39b93a5-5202-440e-8ecc-0b34b62e25f1.proj&quot; on node 1 (default targets).
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  Microsoft.Build (v18.0.5+e22287bf154ea3f7a145a18d21938b0d9c881754)
+  c Microsoft Corporation. All rights reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+MRefBuilder : warning : Ignoring unresolved assembly reference: System.Collections (System.Collections, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a) required by BOOSE [C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\GenerateRefInfo-c39b93a5-5202-440e-8ecc-0b34b62e25f1.proj]
+  Wrote information on 4 namespaces, 44 types, and 135 members
+  Merging duplicate type and member information
+  Merged 0 duplicate type(s) and 0 duplicate member(s)
+Done Building Project &quot;C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\GenerateRefInfo-c39b93a5-5202-440e-8ecc-0b34b62e25f1.proj&quot; (default targets).
+    Last step completed in 00:00:00.6870
+</buildStep>
+<buildStep step="ApplyDocumentModel">
+Applying document model to reflection output...
+    Last step completed in 00:00:00.0461
+</buildStep>
+<buildStep step="AddApiTopicFilenames">
+Adding topic filenames to API members...
+    Last step completed in 00:00:00.0486
+</buildStep>
+<buildStep step="GenerateApiTopicManifest">
+Generating API topic manifest...
+    Last step completed in 00:00:00.0476
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.0045
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file for API content...
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00.0201
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    Last step completed in 00:00:00.0807
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\BuildAssembler.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00.0206
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+<plugIn name="Website Table of Contents Generator" behavior="Before" priority="1000">
+Loading TOC info and adding unique IDs to parent nodes
+</plugIn>Loading configuration...
+Processing topics...
+SHFB: Warning BE0066: ShowMissingComponent: [N:BOOSE] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.AboutBOOSE.about] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ExecutionResult.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;StatementsExecuted&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ExecutionResult.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;Log&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.ExecutionResult.Log] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.ExecutionResult.StatementsExecuted] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Circle(System.Int32,System.Boolean)] Missing &lt;param name=&quot;radius&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Circle(System.Int32,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.DrawTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.DrawTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.getBitmap] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.LoadImage(System.String)] Missing &lt;param name=&quot;fileName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.MoveTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.MoveTo(System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Rect(System.Int32,System.Int32,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.SaveImage(System.String,System.Drawing.Imaging.ImageFormat)] Missing &lt;param name=&quot;fileName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.SaveImage(System.String,System.Drawing.Imaging.ImageFormat)] Missing &lt;param name=&quot;format&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Set(System.Int32,System.Int32)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Set(System.Int32,System.Int32)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;red&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;green&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.SetColour(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;blue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Tri(System.Int32,System.Int32)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.Tri(System.Int32,System.Int32)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.ICanvas.WriteText(System.String)] Missing &lt;param name=&quot;text&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:BOOSE.Ast] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ArrayDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;kind&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ArrayDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ArrayDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;length&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ArrayDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ArrayDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.AssignStatement.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.AssignStatement.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;expr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.AssignStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.AssignStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;op&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;left&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;right&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.BinaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CallStatement.#ctor(System.String,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IExpression})] Missing &lt;param name=&quot;methodName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CallStatement.#ctor(System.String,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IExpression})] Missing &lt;param name=&quot;args&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CallStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CallStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CircleCommand.#ctor(BOOSE.Ast.IExpression,System.Boolean)] Missing &lt;param name=&quot;radius&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CircleCommand.#ctor(BOOSE.Ast.IExpression,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CircleCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CircleCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ClearCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ClearCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CommandStatement.#ctor(BOOSE.Ast.ICommand)] Missing &lt;param name=&quot;cmd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CommandStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.CommandStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.DrawToCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.DrawToCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.DrawToCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.DrawToCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;start&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;end&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;step&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;block&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ForStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ICommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ICommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.#ctor(System.String)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.ToString] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IdentifierExpression.ToString] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;ctx&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IfStatement.#ctor(BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;condition&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IfStatement.#ctor(BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;thenBlock&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IfStatement.#ctor(BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;elseBlock&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IfStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IfStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.IStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;ctx&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.LiteralExpression.#ctor(BOOSE.Runtime.Value)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.LiteralExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.LiteralExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.LiteralExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MethodDeclStatement.#ctor(BOOSE.Runtime.MethodDef)] Missing &lt;param name=&quot;method&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MethodDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MethodDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;ctx&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Ast.MethodDeclStatement.Method] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MoveToCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MoveToCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MoveToCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.MoveToCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PeekStatement.#ctor(System.String,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;dest&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PeekStatement.#ctor(System.String,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;array&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PeekStatement.#ctor(System.String,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PeekStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PeekStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PenCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;r&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PenCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;g&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PenCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PenCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PenCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PokeStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PokeStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PokeStatement.#ctor(System.String,BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PokeStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.PokeStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.RectCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Boolean)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.RectCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Boolean)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.RectCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression,System.Boolean)] Missing &lt;param name=&quot;filled&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.RectCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.RectCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ResetCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.ResetCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.SetCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;w&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.SetCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;h&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.SetCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.SetCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TextCommand.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;rawText&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TextCommand.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;expression&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TextCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TextCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TriCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TriCommand.#ctor(BOOSE.Ast.IExpression,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TriCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.TriCommand.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.UnaryExpression.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;op&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.UnaryExpression.#ctor(System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;expr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.UnaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.UnaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.UnaryExpression.Eval(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.VarDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;type&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.VarDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.VarDeclStatement.#ctor(BOOSE.Runtime.ValueKind,System.String,BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;init&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.VarDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.VarDeclStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WhileStatement.#ctor(BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;cond&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WhileStatement.#ctor(BOOSE.Ast.IExpression,System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;body&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WhileStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WhileStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WriteStatement.#ctor(BOOSE.Ast.IExpression)] Missing &lt;param name=&quot;expr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WriteStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Ast.WriteStatement.Execute(BOOSE.Runtime.ExecutionContext)] Missing &lt;param name=&quot;context&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:BOOSE.Parsing] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.BooseProgramParser.#ctor(BOOSE.Parsing.ExpressionParser)] Missing &lt;param name=&quot;expr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.BooseProgramParser.Parse(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.BooseProgramParser.Parse(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.BooseProgramParser.Parse(System.String)] Missing &lt;param name=&quot;programText&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.ExpressionParser.Parse(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.ExpressionParser.Parse(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.ExpressionParser.Parse(System.String)] Missing &lt;param name=&quot;expr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:BOOSE.Parsing.ParsedProgram] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.ParsedProgram.#ctor(System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement},System.Collections.Generic.IReadOnlyDictionary{System.String,BOOSE.Runtime.MethodDef})] Missing &lt;param name=&quot;main&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Parsing.ParsedProgram.#ctor(System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement},System.Collections.Generic.IReadOnlyDictionary{System.String,BOOSE.Runtime.MethodDef})] Missing &lt;param name=&quot;methods&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Parsing.ParsedProgram.MainStatements] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Parsing.ParsedProgram.Methods] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:BOOSE.Runtime] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.#ctor(BOOSE.Parsing.ExpressionParser)] Missing &lt;param name=&quot;exprParser&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.TryCreate(System.String,System.String,BOOSE.Ast.ICommand@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.TryCreate(System.String,System.String,BOOSE.Ast.ICommand@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.TryCreate(System.String,System.String,BOOSE.Ast.ICommand@)] Missing &lt;param name=&quot;keyword&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.TryCreate(System.String,System.String,BOOSE.Ast.ICommand@)] Missing &lt;param name=&quot;args&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactory.TryCreate(System.String,System.String,BOOSE.Ast.ICommand@)] Missing &lt;param name=&quot;command&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.CommandFactorySingleton.Factory] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactorySingleton.Initialise(BOOSE.Parsing.ExpressionParser)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.CommandFactorySingleton.Initialise(BOOSE.Parsing.ExpressionParser)] Missing &lt;param name=&quot;parser&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.CommandFactorySingleton.Instance] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.ExecutionContext.Canvas] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.ExecutionContext.Output] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.MethodDef.#ctor(System.String,BOOSE.Runtime.ValueKind,System.Collections.Generic.IReadOnlyList{BOOSE.Runtime.ParameterDef},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.MethodDef.#ctor(System.String,BOOSE.Runtime.ValueKind,System.Collections.Generic.IReadOnlyList{BOOSE.Runtime.ParameterDef},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;returnKind&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.MethodDef.#ctor(System.String,BOOSE.Runtime.ValueKind,System.Collections.Generic.IReadOnlyList{BOOSE.Runtime.ParameterDef},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;parameters&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.MethodDef.#ctor(System.String,BOOSE.Runtime.ValueKind,System.Collections.Generic.IReadOnlyList{BOOSE.Runtime.ParameterDef},System.Collections.Generic.IReadOnlyList{BOOSE.Ast.IStatement})] Missing &lt;param name=&quot;body&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.MethodDef.Body] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.MethodDef.Name] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.MethodDef.Parameters] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.MethodDef.ReturnKind] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:BOOSE.Runtime.ParameterDef] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.ParameterDef.#ctor(BOOSE.Runtime.ValueKind,System.String)] Missing &lt;param name=&quot;Kind&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.ParameterDef.#ctor(BOOSE.Runtime.ValueKind,System.String)] Missing &lt;param name=&quot;Name&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.ParameterDef.Kind] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.ParameterDef.Name] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.AsArray] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.AsBoolean] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.AsInt] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.AsReal] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.AsString] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromArray(BOOSE.Runtime.ArrayValue)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromArray(BOOSE.Runtime.ArrayValue)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromArray(BOOSE.Runtime.ArrayValue)] Missing &lt;param name=&quot;arr&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromBoolean(System.Boolean)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromBoolean(System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromBoolean(System.Boolean)] Missing &lt;param name=&quot;v&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromInt(System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromInt(System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromInt(System.Int32)] Missing &lt;param name=&quot;v&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromReal(System.Double)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromReal(System.Double)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromReal(System.Double)] Missing &lt;param name=&quot;v&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromString(System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromString(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.FromString(System.String)] Missing &lt;param name=&quot;v&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.Value.Kind] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:BOOSE.Runtime.Value.Null] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:BOOSE.Runtime.Value.Raw] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:BOOSE.Runtime.Value.ToString] Missing &lt;returns&gt; documentation
+Processed 231 topic(s)
+211 warning(s)
+CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 4 of 15.
+CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
+<plugIn name="Website Table of Contents Generator" behavior="After" priority="1000">
+Generating TOC fragment files
+</plugIn>    Last step completed in 00:00:03.7657
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\bulma.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css.map -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\bulma.css.map
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.min.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\bulma.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\font-awesome.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.min.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\font-awesome.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ja-JP.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\ja-JP.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ko-KR.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\ko-KR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\presentationStyle.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\presentationStyle.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\vs.min.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\vs.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-CN.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\zh-CN.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-TW.css -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\css\zh-TW.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\icons\favicon.ico -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\icons\favicon.ico
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\clipboard.min.js -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\scripts\clipboard.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\highlight.min.js -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\scripts\highlight.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\jquery-3.5.1.min.js -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\scripts\jquery-3.5.1.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\presentationStyle.js -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\scripts\presentationStyle.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.ttf -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-brands-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.woff2 -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-brands-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.ttf -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-regular-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.woff2 -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-regular-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.ttf -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-solid-900.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.woff2 -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-solid-900.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.ttf -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-v4compatibility.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.woff2 -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\webfonts\fa-v4compatibility.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\GeneralError.html -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\GeneralError.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\index.html -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\index.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\PageNotFound.html -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\PageNotFound.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\search.html -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\search.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.aspx -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\SearchHelp.aspx
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.inc.php -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\SearchHelp.inc.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.php -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\SearchHelp.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\Web.Config -&gt; C:\Users\Dutch\source\repos\ase-boose-assignment-rahulsingh4949\Help\Working\Output\Website\Web.Config
+    Last step completed in 00:00:00.0286
+</buildStep>
+<buildStep step="GenerateFullTextIndex">
+Generating full-text index for the website...
+
+    Last step completed in 00:00:00.0842
+</buildStep>
+<buildStep step="CopyingWebsiteFiles">
+Copying website files to output folder...
+
+Copied 388 files for the website content
+    Last step completed in 00:00:00.3304
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.2780
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 1/11/2026 10:03:55 PM.  Total time: 00:00:05.9110
+
+</buildStep>
+</shfbBuild>
